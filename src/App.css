@@ -1,0 +1,539 @@
+
+/* Navbar */
+
+.invitely-navbar {
+  background-color: #fffaf5;
+  padding: 20px 0;
+}
+
+.logo {
+  color: #722c43 !important;
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.logo span,
+.invitely-footer span {
+  color: #c58b91;
+}
+
+.nav-link-custom {
+  color: #56343d;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-link-custom:hover {
+  color: #a44c68;
+}
+
+.nav-button {
+  background-color: #722c43;
+  color: white;
+  text-decoration: none;
+  padding: 11px 22px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Hero Section */
+
+.hero-section {
+  background-color: #f8e9e8;
+  padding: 90px 0;
+}
+
+.hero-content {
+  padding-right: 45px;
+}
+
+.small-heading {
+  color: #a45d70;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero-content h1 {
+  color: #542b3b;
+  font-family: Georgia, serif;
+  font-size: 65px;
+  line-height: 1.2;
+  margin: 25px 0;
+}
+
+.hero-content h1 span {
+  color: #b36c7b;
+  font-style: italic;
+}
+
+.hero-description {
+  color: #705b5e;
+  line-height: 1.9;
+  font-size: 16px;
+  max-width: 470px;
+  margin-bottom: 30px;
+}
+
+.main-button {
+  display: inline-block;
+  background-color: #722c43;
+  color: white;
+  text-decoration: none;
+  padding: 15px 27px;
+  border-radius: 5px;
+}
+
+.main-button:hover,
+.nav-button:hover {
+  background-color: #a45d70;
+  color: white;
+}
+
+.hero-note {
+  color: #8d6c73;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+/* Invitation Preview */
+
+.invitation-area {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.invitation-card {
+  background-color: #fffdf9;
+  width: 330px;
+  min-height: 430px;
+  padding: 45px 25px;
+  text-align: center;
+  border: 1px solid #e9d2ce;
+  outline: 5px solid #fffdf9;
+  box-shadow: 0 15px 35px #8b596333;
+  color: #722c43;
+  z-index: 1;
+}
+
+.card-top {
+  letter-spacing: 3px;
+  font-size: 10px;
+}
+
+.invitation-card h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  margin-top: 25px;
+}
+
+.card-flower {
+  color: #bc8490;
+  font-size: 45px;
+  margin: 15px;
+}
+
+.card-message {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #80646b;
+  line-height: 1.8;
+}
+
+.card-line {
+  width: 70px;
+  height: 1px;
+  background-color: #c58b91;
+  margin: 25px auto;
+}
+
+.card-date {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.invitation-card h3 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+}
+
+.card-location {
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 25px;
+}
+
+.decoration {
+  position: absolute;
+  color: #bd8490;
+  font-size: 80px;
+}
+
+.decoration-one {
+  top: 0;
+  left: 10%;
+}
+
+.decoration-two {
+  bottom: 0;
+  right: 10%;
+}
+
+/* About Section */
+
+.about-section {
+  background-color: #fffaf5;
+  padding: 80px 15px;
+}
+
+.about-section h2,
+.templates-section h2 {
+  color: #542b3b;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin: 18px 0;
+}
+
+.about-section p:last-child,
+.templates-section p {
+  color: #806b6d;
+  line-height: 1.8;
+}
+
+/* Templates */
+
+.templates-section {
+  background-color: #f8e9e8;
+  padding: 80px 0;
+}
+
+.template-box {
+  background-color: #fffaf5;
+  padding: 40px 20px;
+  border: 1px solid #ead5d1;
+  border-radius: 8px;
+  height: 100%;
+  transition: 0.3s;
+}
+
+.template-box:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px #8b596322;
+}
+
+.template-box span {
+  font-size: 40px;
+}
+
+.template-box h4 {
+  color: #722c43;
+  font-family: Georgia, serif;
+  margin-top: 18px;
+}
+
+.template-box p {
+  font-size: 14px;
+}
+
+
+/* Footer */
+
+.invitely-footer {
+  background-color: #641f3b;
+  color: #fffaf5;
+  padding-top: 20px;
+}
+
+.footer-logo {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.footer-logo span {
+  color: #e8aebc;
+}
+
+.invitely-footer p {
+  color: #f5dfe5;
+  line-height: 1.8;
+}
+
+.invitely-footer h5 {
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #f5dfe5;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+
+/* Create Invitation Page */
+
+.create-invitation {
+  background-color: #fffaf5;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+.create-invitation h1 {
+  color: #542b3b;
+  font-family: Georgia, serif;
+  font-size: 42px;
+}
+
+.create-invitation p {
+  color: #806b6d;
+}
+
+/* Step Indicator */
+
+.step-indicator {
+  display: flex;
+  justify-content: center;
+  gap: 65px;
+}
+
+.step {
+  text-align: center;
+  color: #a58b91;
+}
+
+.step span {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #f0dfe2;
+  color: #722c43;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-weight: bold;
+}
+
+.step.active span {
+  background-color: #722c43;
+  color: white;
+}
+
+.step.active p {
+  color: #722c43;
+  font-weight: bold;
+}
+
+/* Form */
+
+.invitation-form {
+  background-color: white;
+  max-width: 850px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 12px;
+  border: 1px solid #f0dfe2;
+  box-shadow: 0 8px 25px #722c4310;
+}
+
+.invitation-form h3 {
+  color: #542b3b;
+  font-family: Georgia, serif;
+}
+
+.event-card {
+  text-align: center;
+  padding: 25px 10px;
+  border: 1px solid #ead5d9;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.event-card span {
+  font-size: 35px;
+}
+
+.event-card h5 {
+  color: #722c43;
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.event-card:hover,
+.event-card.selected {
+  border: 2px solid #722c43;
+  background-color: #fff1f2;
+}
+
+.invitation-form .form-control {
+  padding: 12px;
+  border-color: #ead5d9;
+}
+
+.create-next-btn {
+  background-color: #722c43;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+}
+
+.create-next-btn:hover {
+  background-color: #a45d70;
+}
+
+.create-next-btn:disabled {
+  background-color: #c8b4ba;
+  cursor: not-allowed;
+}
+
+@media (max-width: 576px) {
+  .step-indicator {
+    gap: 20px;
+  }
+
+  .invitation-form {
+    padding: 20px;
+  }
+
+  .create-invitation h1 {
+    font-size: 32px;
+  }
+}
+
+
+
+/* Invitation Design Cards */
+
+.design-card {
+  background: #fff;
+  border: 2px solid #f1dfe3;
+  border-radius: 15px;
+  padding: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.design-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(84, 43, 59, 0.1);
+}
+
+.design-card.selected {
+  border-color: #722c43;
+  background: #fff8fa;
+}
+
+.design-preview {
+  min-height: 210px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.design-preview span {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.design-preview h4 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.design-preview p {
+  margin-bottom: 0;
+}
+
+.classic-design {
+  background: #fffaf0;
+  color: #704c38;
+  border: 2px solid #d8c4a5;
+}
+
+.floral-design {
+  background: #fcebed;
+  color: #803c54;
+  border: 2px solid #e8b9c5;
+}
+
+.romantic-design {
+  background: #f8e1e9;
+  color: #722c43;
+  border: 2px solid #d99aaa;
+}
+
+.romantic-design span {
+  animation: floatHeart 2s infinite ease-in-out;
+}
+
+.celebration-design {
+  background: #fff0dc;
+  color: #8a4b28;
+  border: 2px solid #e9bd86;
+}
+
+.celebration-design span {
+  animation: floatHeart 2s infinite ease-in-out;
+}
+
+@keyframes floatHeart {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.design-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5px 5px;
+}
+
+.design-info h5 {
+  color: #542b3b;
+  margin-bottom: 5px;
+}
+
+.design-info p {
+  color: #806b72;
+  margin-bottom: 0;
+}
+
+.design-type {
+  background: #f8e9e8;
+  color: #722c43;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.selected-text {
+  color: #722c43;
+  font-weight: bold;
+  margin: 10px 5px 0;
+}

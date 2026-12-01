@@ -1,0 +1,37 @@
+{
+  "invitations": [
+    {
+      "eventType": "Birthday",
+      "eventTitle": "gggg",
+      "hostName": "ggg",
+      "eventDate": "2026-11-02",
+      "eventTime": "19:57",
+      "venue": "ggg",
+      "message": "gggggggggggggggggggggggggioooooooooooooooooooootttttttttttttttttttttttttttttttttttttttttttttttttt",
+      "selectedDesign": "Classic",
+      "id": 1
+    },
+    {
+      "eventType": "Baby Shower",
+      "eventTitle": "..lkj",
+      "hostName": "nbhbj",
+      "eventDate": "2026-11-05",
+      "eventTime": "18:05",
+      "venue": "jjjjj",
+      "message": "hbttuiughjhhhhhhhhhhhhhhh",
+      "selectedDesign": "Celebration",
+      "id": 3
+    },
+    {
+      "eventType": "Anniversary",
+      "eventTitle": "30 year of togetherness reena and george",
+      "hostName": "ann",
+      "eventDate": "2026-11-12",
+      "eventTime": "22:28",
+      "venue": "home",
+      "message": "all are cordinaly invaited",
+      "selectedDesign": "Romantic",
+      "id": 4
+    }
+  ]
+}
