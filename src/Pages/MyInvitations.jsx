@@ -630,8 +630,8 @@ function MyInvitations() {
                           <button
                             className="btn btn-sm flex-fill"
                             style={{
-                              backgroundColor:'#bedcf3' ,
-                              color: navy,
+                              backgroundColor:'#3d7cac' ,
+                              color: "#f9f9f9",
                               border: '1px solid #98bfdc'
                             }}
                             onClick={() => setPreviewInvitation(item)}
