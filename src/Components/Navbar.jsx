@@ -6,7 +6,10 @@ function Navbar() {
   const navigate = useNavigate()
 
   return (
-    <nav className="navbar navbar-expand-lg invitely-navbar">
+    <nav className="navbar navbar-expand-lg invitely-navbar" style={{
+    backgroundColor: '#E8DDC9',
+    padding: '20px 0'
+  }}>
       <div className="container">
 
         <Link className="navbar-brand logo" to="/">
